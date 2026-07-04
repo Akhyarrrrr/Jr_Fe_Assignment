@@ -1,0 +1,10 @@
+[
+  { "employeeId": "emp-001", "employeeName": "Alice Johnson", "annual": { "total": 20, "used": 5, "remaining": 15 }, "sick": { "total": 10, "used": 2, "remaining": 8 }, "personal": { "total": 5, "used": 1, "remaining": 4 } },
+  { "employeeId": "emp-002", "employeeName": "Bob Chen", "annual": { "total": 20, "used": 8, "remaining": 12 }, "sick": { "total": 10, "used": 1, "remaining": 9 }, "personal": { "total": 5, "used": 0, "remaining": 5 } },
+  { "employeeId": "emp-003", "employeeName": "Clara Martinez", "annual": { "total": 20, "used": 12, "remaining": 8 }, "sick": { "total": 10, "used": 3, "remaining": 7 }, "personal": { "total": 5, "used": 2, "remaining": 3 } },
+  { "employeeId": "emp-004", "employeeName": "David Park", "annual": { "total": 20, "used": 3, "remaining": 17 }, "sick": { "total": 10, "used": 0, "remaining": 10 }, "personal": { "total": 5, "used": 1, "remaining": 4 } },
+  { "employeeId": "emp-005", "employeeName": "Emma Wilson", "annual": { "total": 20, "used": 15, "remaining": 5 }, "sick": { "total": 10, "used": 5, "remaining": 5 }, "personal": { "total": 5, "used": 3, "remaining": 2 } },
+  { "employeeId": "emp-006", "employeeName": "Frank Nguyen", "annual": { "total": 20, "used": 6, "remaining": 14 }, "sick": { "total": 10, "used": 4, "remaining": 6 }, "personal": { "total": 5, "used": 0, "remaining": 5 } },
+  { "employeeId": "emp-007", "employeeName": "Grace Kim", "annual": { "total": 20, "used": 2, "remaining": 18 }, "sick": { "total": 10, "used": 1, "remaining": 9 }, "personal": { "total": 5, "used": 1, "remaining": 4 } },
+  { "employeeId": "emp-008", "employeeName": "Henry Davis", "annual": { "total": 15, "used": 1, "remaining": 14 }, "sick": { "total": 10, "used": 0, "remaining": 10 }, "personal": { "total": 5, "used": 0, "remaining": 5 } }
+]

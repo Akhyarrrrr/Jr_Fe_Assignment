@@ -1,0 +1,10 @@
+[
+  { "id": "emp-001", "name": "Alice Johnson", "email": "alice@example.com", "department": "Engineering", "role": "Senior Developer", "joinDate": "2022-03-15" },
+  { "id": "emp-002", "name": "Bob Chen", "email": "bob@example.com", "department": "Engineering", "role": "Backend Developer", "joinDate": "2023-01-10" },
+  { "id": "emp-003", "name": "Clara Martinez", "email": "clara@example.com", "department": "Design", "role": "UX Designer", "joinDate": "2022-07-22" },
+  { "id": "emp-004", "name": "David Park", "email": "david@example.com", "department": "Marketing", "role": "Marketing Lead", "joinDate": "2021-11-05" },
+  { "id": "emp-005", "name": "Emma Wilson", "email": "emma@example.com", "department": "Sales", "role": "Sales Manager", "joinDate": "2023-04-18" },
+  { "id": "emp-006", "name": "Frank Nguyen", "email": "frank@example.com", "department": "HR", "role": "HR Specialist", "joinDate": "2022-09-30" },
+  { "id": "emp-007", "name": "Grace Kim", "email": "grace@example.com", "department": "Finance", "role": "Financial Analyst", "joinDate": "2023-06-12" },
+  { "id": "emp-008", "name": "Henry Davis", "email": "henry@example.com", "department": "Engineering", "role": "Frontend Developer", "joinDate": "2024-02-01" }
+]

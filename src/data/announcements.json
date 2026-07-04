@@ -1,0 +1,30 @@
+[
+  {
+    "id": "ann-001",
+    "title": "Office Closed for Summer Holiday",
+    "content": "Dear team, We would like to inform you that the office will be closed from August 14th through August 18th for our annual summer holiday. During this period, all employees are encouraged to take time off and recharge. The office will reopen on Monday, August 21st. For any urgent matters during the closure, please contact your department head directly. We hope everyone enjoys a well-deserved break and comes back refreshed. Thank you for your continued hard work and dedication.",
+    "author": "Frank Nguyen, HR",
+    "date": "2026-07-01"
+  },
+  {
+    "id": "ann-002",
+    "title": "Welcome Our New Frontend Developer",
+    "content": "We are excited to announce that Henry Davis has joined our Engineering team as a Frontend Developer. Henry brings over four years of experience in React and modern web development. He will be working closely with Alice and the frontend team to improve our customer-facing dashboard and internal tools. Henry holds a degree in Computer Science and previously worked at a fast-growing SaaS startup where he led several major UI overhauls. Please join us in giving Henry a warm welcome. He will be sitting with the Engineering team on the third floor. Feel free to stop by his desk and introduce yourself, or reach out to him on Slack. His first day was February 1st and he has already hit the ground running with contributions to our component library.",
+    "author": "Alice Johnson, Engineering Lead",
+    "date": "2026-06-15"
+  },
+  {
+    "id": "ann-003",
+    "title": "Updated Remote Work Policy Effective August",
+    "content": "After careful consideration and reviewing the results of our recent employee survey, we are updating the company's remote work policy. Starting August 1st, employees will have the flexibility to work remotely up to three days per week. The remaining two days should be in-office to facilitate team collaboration and in-person meetings. This hybrid model aims to balance the productivity benefits of remote work with the creative energy that comes from in-person collaboration. Managers will work with their teams to establish which days make the most sense for their specific needs. The policy also includes provisions for fully remote work for up to four weeks per year, subject to manager approval. We believe this change will improve work-life balance while maintaining our collaborative culture. Please direct any questions to your department head or the HR team.",
+    "author": "Frank Nguyen, HR",
+    "date": "2026-06-28"
+  },
+  {
+    "id": "ann-004",
+    "title": "Q3 All-Hands Meeting: Save the Date",
+    "content": "Mark your calendars. Our Q3 2026 All-Hands meeting is scheduled for Friday, July 25th from 2:00 PM to 4:00 PM. This will be held in the main conference hall on the ground floor. The agenda includes a review of our Q2 performance, updates on major initiatives across departments, and an open Q&A session with the leadership team. We will also be recognizing outstanding contributors from the past quarter and sharing details about upcoming team-building events planned for the fall. Light refreshments will be served after the meeting, giving everyone a chance to connect informally. Attendance is mandatory for all full-time employees. Please confirm your attendance by responding to the calendar invite that will be sent out later this week. If you are unable to attend due to client commitments or pre-approved leave, please notify your manager in advance.",
+    "author": "Emma Wilson, Sales Manager",
+    "date": "2026-07-03"
+  }
+]
