@@ -6,8 +6,8 @@ The app uses local JSON data only. There is no backend. Leave requests and appro
 
 ## Demo
 
-- **Live**: [Add your Vercel deployment URL here]
-- **Source**: [Add your GitHub repo URL here]
+- **Live**: [https://jr-fe-assignment-yar.vercel.app/](https://jr-fe-assignment-yar.vercel.app/)
+- **Source**: [https://github.com/Akhyarrrrr/Jr_Fe_Assignment](https://github.com/Akhyarrrrr/Jr_Fe_Assignment)
 
 ## Features
 
@@ -26,6 +26,7 @@ The app uses local JSON data only. There is no backend. Leave requests and appro
 - **Company Calendar**: Month view for announcements, leave windows, and attendance exceptions.
 - **Notifications**: Header notification center with per-item and bulk read controls.
 - **Loading states**: Skeleton UI for lazy chart loading and AI summarization.
+- **Splash screen**: Short first-session intro overlay before the dashboard.
 - **Animations**: Subtle CSS micro motion with reduced-motion support.
 
 ## Tech Stack
@@ -138,18 +139,20 @@ The UI handles missing API keys, loading, successful summaries, and API errors i
 | Profile page | Directory-to-profile employee detail flow. |
 | Loading states | Skeleton UI for lazy chart loading and AI summarization. |
 | Notifications | Header notification center with persisted per-item and bulk read state. |
+| Splash screen | 900ms first-session intro overlay using sessionStorage. |
 | Animations | Subtle CSS micro motion with reduced-motion support. |
 
 ## Demo Script
 
-1. Open Attendance, switch between Daily and Monthly, and show the lazy-loaded chart.
-2. Open Leave Management, submit an invalid request to show validation, then submit a valid pending request.
-3. Open the notification bell and show the new pending leave item, then mark one item read or mark all read.
-4. Return to Leave Management and approve or reject a pending request.
-5. Open Directory, search for an employee, then click View Profile and return.
-6. Open Company Calendar, move between months, and select a day with leave or attendance events.
-7. Open Announcements and show the disabled AI state without a key, or run a summary with `VITE_GROQ_API_KEY` set.
-8. Toggle dark mode and resize to mobile to show the drawer and responsive layout.
+1. Open the deployed app and show the short first-session splash screen.
+2. Open Attendance, switch between Daily and Monthly, and show the lazy-loaded chart.
+3. Open Leave Management, submit an invalid request to show validation, then submit a valid pending request.
+4. Open the notification bell and show the new pending leave item, then mark one item read or mark all read.
+5. Return to Leave Management and approve or reject a pending request.
+6. Open Directory, search for an employee, then click View Profile and return.
+7. Open Company Calendar, move between months, and select a day with leave or attendance events.
+8. Open Announcements and show the disabled AI state without a key, or run a summary with `VITE_GROQ_API_KEY` set.
+9. Toggle dark mode and resize to mobile to show the drawer and responsive layout.
 
 ## Deployment
 

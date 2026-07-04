@@ -59,6 +59,19 @@
     animation: card-enter 180ms ease-out both;
   }
 
+  .splash-screen {
+    animation: splash-enter 180ms ease-out both;
+  }
+
+  .splash-panel {
+    animation: splash-panel-enter 240ms ease-out both;
+  }
+
+  .splash-progress {
+    transform-origin: left;
+    animation: splash-progress 900ms ease-out both;
+  }
+
   @keyframes view-enter {
     from {
       opacity: 0;
@@ -78,6 +91,35 @@
     to {
       opacity: 1;
       transform: translateY(0);
+    }
+  }
+
+  @keyframes splash-enter {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes splash-panel-enter {
+    from {
+      opacity: 0;
+      transform: translateY(8px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
+  @keyframes splash-progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
     }
   }
 }
